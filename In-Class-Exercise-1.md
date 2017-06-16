@@ -1,6 +1,6 @@
-## In Class Exercise 1
+# In Class Exercise 1
 
-# 1. Difference between Python 2 and Python 3
+## 1. Difference between Python 2 and Python 3
 
 a. print : 
 
@@ -20,10 +20,10 @@ In Python 2, giving the variable that is iterated over in a list comprehension t
 
 In Python 3, this bug has been, so you can use a variable name you already used for the control variable in your list comprehension without worrying about it leaking out and messing with the values of the variables in the rest of your code.
 
-# 2. Calculate Circumference of Circle:
+## 2. Calculate Circumference of Circle:
 
 ![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/ICE1/Documentation/1.JPG)
 
-# 3. Display Reverse of a number:
+## 3. Display Reverse of a number:
 
 ![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/ICE1/Documentation/2.JPG)
