@@ -1,6 +1,6 @@
-## Lab Assignment 1
+#  Lab Assignment 1
 
-# 1. Even or Odd
+## 1. Even or Odd
 
 Source Code and Output:
 
@@ -20,7 +20,7 @@ Output when odd integer is given:
 
 ![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/Assignment1/Documentation/4.PNG)
 
-# 2. Perimeter of a rectangle:
+## 2. Perimeter of a rectangle:
 
 Source and Output:
 
@@ -36,7 +36,7 @@ Output when Float value is given:
 
 ![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/Assignment1/Documentation/7.PNG)
 
-# 3. Guess the number:
+## 3. Guess the number:
 
 Source and Output:
 
