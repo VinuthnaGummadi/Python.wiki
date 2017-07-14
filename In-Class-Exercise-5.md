@@ -6,4 +6,4 @@ In Class Exercise 5
 
 2. numpy:
 
-![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/ICE5/Documentation/1.JPG)
+![](https://github.com/VinuthnaGummadi/Python/blob/master/PhytonProject/ICE5/Documentation/2.JPG)
